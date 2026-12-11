@@ -67,7 +67,7 @@ if choice=="Login":
                     menu2 = ["K-Nearest Neighbors", "Decision Tree", "Random Forest",
                              "Naive Bayes","ExtraTreesClassifier"]
                     choice2 = st.selectbox("Select ML",menu2)
-                    sfile1 = bz2.BZ2File('features.pkl', 'r')
+                    sfile1 = bz2.BZ2File('features.pkl', 'rb')
                     selected_features=pickle.load(sfile1)
                     choices=[]
                     k=0
@@ -80,7 +80,7 @@ if choice=="Login":
                             choices.append(0)
                         k=k+1
                     b2=st.button("Predict")
-                    sfile = bz2.BZ2File('model.pkl', 'r')
+                    sfile = bz2.BZ2File('model.pkl', 'rb')
                     model=pickle.load(sfile)
                     tdata=choices
                     df=pd.read_csv("Disease precaution.csv")
