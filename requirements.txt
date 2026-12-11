@@ -1,5 +1,4 @@
-numpy
-streamlit
+numpy==1.26.4
 pillow
 scikit-learn==1.3.0
 pandas
